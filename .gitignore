@@ -1,0 +1,10 @@
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+tfplan.binary
+.DS_Store
+infrastructure/stacks/*/common-variables.tf
+infrastructure/stacks/*/locals.tf
+infrastructure/stacks/*/providers.tf
+infrastructure/stacks/*/versions.tf
